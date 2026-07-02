@@ -7,7 +7,7 @@ requires-python = ">=3.13"
 dependencies = [
     "datadirtest",
     "freezegun>=1.5.2",
-    "keboola-component>=1.6.10",
+    "keboola-component>=1.11.0",
     "mock>=5.2.0",
     "py7zr>=1.0.0",
 ]
